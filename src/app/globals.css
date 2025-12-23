@@ -1,0 +1,272 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* Neutral */
+  --color-neutral-0: #ffffff;
+  --color-neutral-25: #f7f8f8;
+  --color-neutral-50: #f2f3f3;
+  --color-neutral-100: #e5e7e8;
+  --color-neutral-200: #ced1d3;
+  --color-neutral-300: #acb1b4;
+  --color-neutral-400: #82898e;
+  --color-neutral-500: #676e73;
+  --color-neutral-600: #555a5e;
+  --color-neutral-700: #4b4f53;
+  --color-neutral-800: #383a3d;
+  --color-neutral-900: #292b2e;
+  --color-neutral-950: #14181b;
+  --color-neutral-1000: #000000;
+
+  /* Red */
+  --color-red-50: #fff1f3;
+  --color-red-100: #ffdfe3;
+  --color-red-200: #ffc5cc;
+  --color-red-300: #ff9da8;
+  --color-red-400: #ff6577;
+  --color-red-500: #fe354c;
+  --color-red-600: #ed1c34;
+  --color-red-700: #c70e23;
+  --color-red-800: #a41021;
+  --color-red-900: #881421;
+  --color-red-950: #4a050d;
+
+  /* Blue */
+  --color-blue-50: #f0f8fe;
+  --color-blue-100: #ddeffc;
+  --color-blue-200: #c3e5fa;
+  --color-blue-300: #99d5f7;
+  --color-blue-400: #69bef1;
+  --color-blue-500: #389ae9;
+  --color-blue-600: #3186df;
+  --color-blue-700: #2870cd;
+  --color-blue-800: #275ba6;
+  --color-blue-900: #254d83;
+  --color-blue-950: #1b3050;
+
+  /* Orange */
+  --color-orange-50: #fff8eb;
+  --color-orange-100: #fdebc8;
+  --color-orange-200: #fbd58c;
+  --color-orange-300: #fab94f;
+  --color-orange-400: #f89e23;
+  --color-orange-500: #f27c0e;
+  --color-orange-600: #d65a09;
+  --color-orange-700: #b23b0b;
+  --color-orange-800: #902e10;
+  --color-orange-900: #772610;
+  --color-orange-950: #441104;
+
+  /* Green */
+  --color-green-50: #f1fcf2;
+  --color-green-100: #ddfbe1;
+  --color-green-200: #bef4c6;
+  --color-green-300: #8bea9a;
+  --color-green-400: #51d767;
+  --color-green-500: #29be42;
+  --color-green-600: #20b038;
+  --color-green-700: #1a7b2a;
+  --color-green-800: #1a6127;
+  --color-green-900: #175022;
+  --color-green-950: #072c0f;
+
+  /* ---------------------- */
+  /*  RADIUS                */
+  /* ---------------------- */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Typography */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+}
+
+/* ------------------------------------------------------------------------- */
+/* LIGHT MODE TOKENS                                                         */
+/* ------------------------------------------------------------------------- */
+:root {
+  --radius: 0.625rem;
+
+  /* Base / Surfaces */
+  --background: var(--color-neutral-25);
+  --foreground: var(--color-neutral-900);
+
+  --card: var(--color-neutral-0);
+  --card-foreground: var(--color-neutral-900);
+
+  --popover: var(--color-neutral-0);
+  --popover-foreground: var(--color-neutral-900);
+
+  /* Primary (Blue scale) */
+  --primary: var(--color-blue-600);
+  --primary-foreground: var(--color-neutral-0);
+
+  /* Secondary (Neutral scale) */
+  --secondary: var(--color-neutral-100);
+  --secondary-foreground: var(--color-neutral-800);
+
+  /* Muted */
+  --muted: var(--color-neutral-50);
+  --muted-foreground: var(--color-neutral-500);
+
+  /* Accent (Orange scale) */
+  --accent: var(--color-neutral-100);
+  --accent-foreground: var(--color-neutral-900);
+
+  /* Destructive (Red scale) */
+  --destructive: var(--color-red-600);
+  --destructive-foreground: var(--color-neutral-0);
+
+  /* Border / Input / Ring */
+  --border: var(--color-neutral-200);
+  --input: var(--color-neutral-200);
+  --ring: var(--color-blue-500);
+
+  /* Charts (use brand palette) */
+  --chart-1: var(--color-blue-500);
+  --chart-2: var(--color-green-500);
+  --chart-3: var(--color-orange-400);
+  --chart-4: var(--color-red-500);
+  --chart-5: var(--color-blue-800);
+
+  /* Sidebar */
+  --sidebar: var(--color-neutral-0);
+  --sidebar-foreground: var(--color-neutral-900);
+  --sidebar-primary: var(--color-blue-600);
+  --sidebar-primary-foreground: var(--color-neutral-0);
+  --sidebar-accent: var(--color-neutral-50);
+  --sidebar-accent-foreground: var(--color-neutral-900);
+  --sidebar-border: var(--color-neutral-200);
+  --sidebar-ring: var(--color-blue-500);
+}
+
+/* ------------------------------------------------------------------------- */
+/* DARK MODE TOKENS                                                          */
+/* ------------------------------------------------------------------------- */
+.dark {
+  --background: var(--color-neutral-950);
+  --foreground: var(--color-neutral-0);
+
+  --card: var(--color-neutral-900);
+  --card-foreground: var(--color-neutral-0);
+
+  --popover: var(--color-neutral-900);
+  --popover-foreground: var(--color-neutral-0);
+
+  /* Primary (Blue scale) */
+  --primary: var(--color-blue-400);
+  --primary-foreground: var(--color-neutral-950);
+
+  /* Secondary (Neutral scale) */
+  --secondary: var(--color-neutral-800);
+  --secondary-foreground: var(--color-neutral-0);
+
+  /* Muted */
+  --muted: var(--color-neutral-800);
+  --muted-foreground: var(--color-neutral-400);
+
+  /* Accent (Orange scale) */
+  --accent: var(--color-orange-400);
+  --accent-foreground: var(--color-neutral-950);
+
+  /* Destructive (Red scale) */
+  --destructive: var(--color-red-500);
+  --destructive-foreground: var(--color-neutral-0);
+
+  /* Border / Input / Ring */
+  --border: color-mix(in srgb, var(--color-neutral-1000) 10%, transparent);
+  --input: color-mix(in srgb, var(--color-neutral-1000) 15%, transparent);
+  --ring: var(--color-blue-400);
+
+  /* Charts (use brand palette) */
+  --chart-1: var(--color-blue-300);
+  --chart-2: var(--color-green-400);
+  --chart-3: var(--color-orange-300);
+  --chart-4: var(--color-red-400);
+  --chart-5: var(--color-blue-700);
+
+  /* Sidebar */
+  --sidebar: var(--color-neutral-900);
+  --sidebar-foreground: var(--color-neutral-0);
+  --sidebar-primary: var(--color-blue-400);
+  --sidebar-primary-foreground: var(--color-neutral-950);
+  --sidebar-accent: var(--color-neutral-800);
+  --sidebar-accent-foreground: var(--color-neutral-0);
+  --sidebar-border: color-mix(in srgb, var(--color-neutral-1000) 10%, transparent);
+  --sidebar-ring: var(--color-blue-400);
+}
+
+/* ------------------------------------------------------------------------- */
+/* BASE LAYER                                                                */
+/* ------------------------------------------------------------------------- */
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: color-mix(in srgb, var(--ring) 50%, transparent);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* REMOVE SHADCN DEFAULT ORANGE + BLUE */
+.rdp-day_selected {
+  background-color: var(--selected-color) !important;
+  color: white !important;
+}
+
+.rdp-day_selected:hover {
+  opacity: 0.85 !important;
+}
+
+/* Remove today's default blue bubble */
+.rdp-day_today:not(.rdp-day_selected) {
+  background-color: transparent !important;
+  color: inherit !important;
+}
